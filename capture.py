@@ -3,7 +3,8 @@
 Runs once a day (GitHub Actions). Standard library only, no API key.
 Writes:
   snapshots/YYYY-MM-DD.csv.gz  every listed coin, with market data where CoinGecko has it
-  graveyard.csv                one row per coin that was listed yesterday and is gone today
+  graveyard.csv                one row per coin that is missing from GRACE snapshots in a row
+                               (so a coin that drops off for a day or two and comes back is not logged)
 """
 import csv, gzip, io, json, os, sys, time, urllib.error, urllib.request
 from datetime import datetime, timezone
@@ -12,6 +13,7 @@ API = "https://api.coingecko.com/api/v3"
 SNAP_DIR = "snapshots"
 GRAVE = "graveyard.csv"
 FIELDS = ["id", "symbol", "name", "price_usd", "market_cap_usd", "volume_24h_usd", "rank", "last_updated"]
+GRACE = 3  # snapshots in a row a coin must be missing before it counts as dead
 GRAVE_FIELDS = ["date_gone", "last_seen", "id", "symbol", "name", "last_price_usd", "last_market_cap_usd", "last_volume_24h_usd", "last_rank"]
 
 
@@ -75,16 +77,39 @@ def previous_snapshot(day):
         return days[-1], {r["id"]: r for r in csv.DictReader(f)}
 
 
-def log_dead(prev_day, prev, coins, day):
-    gone = sorted(set(prev) - set(coins))
+def snapshot_days():
+    if not os.path.isdir(SNAP_DIR):
+        return []
+    return sorted(f[:10] for f in os.listdir(SNAP_DIR) if f.endswith(".csv.gz"))
+
+
+def load_snapshot(day):
+    with gzip.open(os.path.join(SNAP_DIR, day + ".csv.gz"), "rt", encoding="utf-8") as f:
+        return {r["id"]: r for r in csv.DictReader(f)}
+
+
+def log_dead():
+    """Log coins seen in a snapshot and missing from each of the GRACE snapshots after it.
+
+    Looks at the newest GRACE+1 snapshots, so each coin is logged once, on the run that confirms it.
+    Returns None while there are not enough snapshots yet."""
+    days = snapshot_days()
+    if len(days) < GRACE + 1:
+        return None
+    window = days[-(GRACE + 1):]
+    base = load_snapshot(window[0])
+    seen_later = set()
+    for d in window[1:]:
+        seen_later |= set(load_snapshot(d))
+    gone = sorted(set(base) - seen_later)
     new_file = not os.path.exists(GRAVE)
     with open(GRAVE, "a", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         if new_file:
             w.writerow(GRAVE_FIELDS)
         for cid in gone:
-            p = prev[cid]
-            w.writerow([day, prev_day, cid, p.get("symbol"), p.get("name"), p.get("price_usd"), p.get("market_cap_usd"), p.get("volume_24h_usd"), p.get("rank")])
+            p = base[cid]
+            w.writerow([window[1], window[0], cid, p.get("symbol"), p.get("name"), p.get("price_usd"), p.get("market_cap_usd"), p.get("volume_24h_usd"), p.get("rank")])
     return gone
 
 
@@ -95,11 +120,11 @@ def main():
     if prev and len(coins) < 0.8 * len(prev):  # a broken API reply must not bury thousands of live coins
         sys.exit(f"Only {len(coins)} coins vs {len(prev)} yesterday: refusing to log deaths. Rerun later.")
     print("wrote", write_snapshot(coins, day))
-    if prev:
-        gone = log_dead(prev_day, prev, coins, day)
-        print(f"{len(gone)} coins gone since {prev_day}")
+    gone = log_dead()
+    if gone is None:
+        print(f"fewer than {GRACE + 1} snapshots: nothing confirmed dead yet")
     else:
-        print("first snapshot: nothing to compare yet")
+        print(f"{len(gone)} coins confirmed dead (missing {GRACE} snapshots in a row)")
 
 
 if __name__ == "__main__":
