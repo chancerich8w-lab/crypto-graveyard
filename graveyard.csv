@@ -21,3 +21,80 @@ date_gone,last_seen,id,symbol,name,last_price_usd,last_market_cap_usd,last_volum
 2026-12-23,2026-12-22,trustpad-2-0,tpad,TrustPad,2.48e-06,758.08,0.0,14255
 2026-12-23,2026-12-22,v1-punk-strategic-reserve,punksr,V1 Punk Strategic Reserve,0.00022794,143979,0.0,4814
 2026-12-23,2026-12-22,zero-fee-trading-on-solana,untaxed,Zero-Fee Trading on Solana,2.03e-06,2033.79,0.0,13547
+2026-12-25,2026-12-23,abtc,abtc,aBTC,,,,
+2026-12-25,2026-12-23,apechainhoes,hoes,ApeChainHOES,1.86e-06,1863.05,0.0,13727
+2026-12-25,2026-12-23,arena-token,arena,ArenaSwap,0.00033461,0.0,0.0,
+2026-12-25,2026-12-23,asteroid-neiro,mrasteroid,ASTEROID NEIRO,2.78e-06,2783.44,0.0,12857
+2026-12-25,2026-12-23,athenadao-token,ath,AthenaDAO,0.006423,112724,0.0,5198
+2026-12-25,2026-12-23,base-dog,dog,Base DOG,7.2,23985,0.0,7939
+2026-12-25,2026-12-23,base-street,street,Base Street,7.65379e-07,0.0,0.0,
+2026-12-25,2026-12-23,bee,bee,Bee,6.85e-06,6851.35,0.0,10729
+2026-12-25,2026-12-23,beefy-escrowed-sonic,bes,Beefy-escrowed Sonic,0.03315403,7520.62,0.0,10509
+2026-12-25,2026-12-23,bitcoin-wizard,mim,Bitcoin Wizard,2.02e-06,2021.77,0.0,13561
+2026-12-25,2026-12-23,bongbong,bong,BONGBONG,2.253e-05,22534,0.0,8071
+2026-12-25,2026-12-23,bored-candy-city,candy,Bored Candy City,0.00017253,41414,0.0,6855
+2026-12-25,2026-12-23,bucky,bucky,Bucky,4.9399e-08,3408.57,0.0,12406
+2026-12-25,2026-12-23,ceranos,crs,CERANOS,1.08e-06,0.0,0.0,
+2026-12-25,2026-12-23,compute-network-2,cpu,Compute Network,2.74e-06,2620.33,0.0,12988
+2026-12-25,2026-12-23,degenerate,degen,Degenerate,5.08e-06,5074.69,0.0,11421
+2026-12-25,2026-12-23,dewa-go,dewa,DEWA GO,3.13e-06,3129.81,0.0,12612
+2026-12-25,2026-12-23,dinero-2,dinero,Dinero,0.01895792,23940088,0.0,628
+2026-12-25,2026-12-23,dog-saved-by-grok,lia,Dog saved by Grok,3.03e-06,3031.85,0.0,12673
+2026-12-25,2026-12-23,dype,dype,DYPE [OLD],0.098941,0.0,0.0,
+2026-12-25,2026-12-23,eternalai,eai,EternalAI,0.00111828,356140,0.0,3734
+2026-12-25,2026-12-23,fashai,fash,FashAI,1.096e-05,0.0,0.0,
+2026-12-25,2026-12-23,gladius,gladius,GLADIUS,3.26e-06,26107,0.0,7786
+2026-12-25,2026-12-23,heheh,heheh,heheh,3.69e-06,3688.73,0.0,12218
+2026-12-25,2026-12-23,impulse-2,impulse,IMPULSE,9.16e-06,9139.73,0.0,10064
+2026-12-25,2026-12-23,jack-potts-by-virtuals,jack,Jack Potts by Virtuals,1.415e-05,8161.08,0.0,10328
+2026-12-25,2026-12-23,jelli,jelli,Jelli,4.152e-05,0.0,0.0,
+2026-12-25,2026-12-23,just-hold-8-worth,8,Just Hold $8 Worth,1.94e-06,1940.74,0.0,13648
+2026-12-25,2026-12-23,kamabla,kamabla,Kamabla,1.19e-05,10440.38,0.0,9771
+2026-12-25,2026-12-23,kredo,kredo,Kredo,3.09e-06,3091.8,0.0,12637
+2026-12-25,2026-12-23,lioness,lioness,Lioness,1.2e-06,1202.27,0.0,14140
+2026-12-25,2026-12-23,looking-up,up,Looking Up,5.22e-06,5215.74,0.0,11363
+2026-12-25,2026-12-23,metis-bridged-wbtc-metis-andromeda,wbtc,Metis Bridged WBTC (Metis Andromeda),,,,
+2026-12-25,2026-12-23,misser,misser,Misser,9.48e-06,0.0,0.0,
+2026-12-25,2026-12-23,monkey-the-picasso,monkey,Monkey The Picasso,3.85e-06,3771.23,0.0,12175
+2026-12-25,2026-12-23,moonlake-ai,moonlake,Moonlake AI,1.87e-06,1865.37,0.0,13722
+2026-12-25,2026-12-23,morse-2,morse,MORSE,1.707e-05,17072.13,0.0,8642
+2026-12-25,2026-12-23,nftx,nftx,NFTX,6.0,3899259,0.0,1593
+2026-12-25,2026-12-23,norm,norm,Norm,3.32939e-07,3329.39,0.0,12474
+2026-12-25,2026-12-23,novaex-ai,nex,Novaex AI,0.00095552,0.0,0.0,
+2026-12-25,2026-12-23,octopus-ai,coded,Octopus AI,6.26e-06,6257.36,0.0,10964
+2026-12-25,2026-12-23,oil,oil,OIL,2.42e-06,2364.99,0.0,13228
+2026-12-25,2026-12-23,opengenome,ognome,OpenGenome,2.1e-06,2101.22,0.0,13474
+2026-12-25,2026-12-23,oxedium,oxe,Oxedium,2.97e-06,2378.76,0.0,13216
+2026-12-25,2026-12-23,p-is-everything,p,p is everything,1.89e-06,1848.98,0.0,13746
+2026-12-25,2026-12-23,pickle-2,pickle,Pickle,0.00017069,11849.52,0.0,9487
+2026-12-25,2026-12-23,plasma-finance,ppay,Plasma Finance,1.215e-05,11539.55,0.0,9555
+2026-12-25,2026-12-23,plotz,plotz,Plotz,2.73e-06,2723.44,0.0,12908
+2026-12-25,2026-12-23,powersnookercoin,psc,PowerSnookerCoin,0.0027223,1633380,0.0,2231
+2026-12-25,2026-12-23,puffy,puffy,Puffy,4.16141e-07,18493.53,0.0,8451
+2026-12-25,2026-12-23,quiver-depin,quiver,Quiver DePIN,3.44e-06,3441.64,0.0,12385
+2026-12-25,2026-12-23,rocket-frog,hoppy,Rocket Frog,4.91e-06,4903.64,0.0,11503
+2026-12-25,2026-12-23,rome-stablecoin,rome,ROME Stablecoin,1.003,1198618,0.0,2484
+2026-12-25,2026-12-23,sentient-ai,setai,SETAI Agents,0.00023568,23568,0.0,7971
+2026-12-25,2026-12-23,sharp-ai-2,sharp,Sharp AI,7.27e-06,0.0,0.0,
+2026-12-25,2026-12-23,shiyo,shiyo,shiyo,3.87e-06,3870.09,0.0,12107
+2026-12-25,2026-12-23,simpcoin,simp,SimpCoin,2.78e-06,2779.92,0.0,12859
+2026-12-25,2026-12-23,sint-truidense-voetbalvereniging-fan-token,stv,Sint-Truidense Voetbalvereniging Fan Token,0.04764598,16588.33,0.0,8707
+2026-12-25,2026-12-23,skimask-pnut,skinut,Skimask Pnut,1.059e-05,10495.62,0.0,9756
+2026-12-25,2026-12-23,solice,slc,Solice,1.817e-05,0.0,0.0,
+2026-12-25,2026-12-23,soter,soter,Soter,2.64e-06,2533.46,0.0,13067
+2026-12-25,2026-12-23,sproutai,sprt,SproutAI,2.61e-06,2610.95,0.0,12996
+2026-12-25,2026-12-23,strato-silvst-tokenized-silver,silvst,STRATO SILVST Tokenized Silver,43.62,0.0,0.0,
+2026-12-25,2026-12-23,strato-usdst,usdst,USDST,0.999274,25630,0.0,7820
+2026-12-25,2026-12-23,tokenrips,rips,TokenRips,2.16e-06,2028.66,0.0,13552
+2026-12-25,2026-12-23,troll-s-brother,fapguy,Troll's Brother,3.71e-06,3710.96,0.0,12206
+2026-12-25,2026-12-23,u20bf,₿,U20BF,1.97e-06,1904.96,0.0,13682
+2026-12-25,2026-12-23,usd-somnia,usdso,USD Somnia,0.895795,2621156,0.0,1864
+2026-12-25,2026-12-23,velyn-cash,vcash,Velyn Cash,2.87e-06,2866.62,0.0,12786
+2026-12-25,2026-12-23,vernus,ver,Vernus,2.13e-06,2130.27,0.0,13440
+2026-12-25,2026-12-23,winter-doge,winterdoge,Winter Doge,2.5e-06,2499.88,0.0,13099
+2026-12-25,2026-12-23,woo,woo,ウー,1.91e-06,1913.2,0.0,13673
+2026-12-25,2026-12-23,wrapped-intel-xstock,wintcx,Wrapped Intel xStock,,,,
+2026-12-25,2026-12-23,wrapped-robinhood-xstock,whoodx,Wrapped Robinhood xStock,,,,
+2026-12-25,2026-12-23,wrapped-staked-usdt,wstusdt,Wrapped Staked USDT,,,,
+2026-12-25,2026-12-23,your-new-savings,savings,your new savings,3.26e-06,3254.77,0.0,12523
+2026-12-25,2026-12-23,zkterm,zktr,zkTerm,1.75e-06,1752.84,0.0,13829
